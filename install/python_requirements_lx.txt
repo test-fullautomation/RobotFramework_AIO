@@ -2,5 +2,6 @@
 # See atest/README.rst for more information.
 #
 # For pinned versions ensuring reproducible builds, see python_requirements_lx.lock
+--extra-index-url https://download.pytorch.org/whl/cu132
 # Import all pinned versions from the lock file
 -r python_requirements_lx.lock
